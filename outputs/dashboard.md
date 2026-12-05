@@ -1,6 +1,6 @@
 # note運用ダッシュボード
 
-更新日: 2026-12-05
+更新日: 2026-12-06
 
 ## 今日見る順番
 
@@ -77,11 +77,11 @@
 
 ## Codex実行リマインド
 
+- [2026-12-06-daily-codex-reminder.md](outputs/reminders/2026-12-06-daily-codex-reminder.md)
 - [2026-12-05-draft-codex-reminder.md](outputs/reminders/2026-12-05-draft-codex-reminder.md)
 - [2026-12-05-daily-codex-reminder.md](outputs/reminders/2026-12-05-daily-codex-reminder.md)
 - [2026-12-04-draft-codex-reminder.md](outputs/reminders/2026-12-04-draft-codex-reminder.md)
 - [2026-12-03-daily-codex-reminder.md](outputs/reminders/2026-12-03-daily-codex-reminder.md)
-- [2026-12-02-draft-codex-reminder.md](outputs/reminders/2026-12-02-draft-codex-reminder.md)
 
 
 ## 公開済み記事
