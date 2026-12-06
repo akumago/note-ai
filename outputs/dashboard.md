@@ -77,11 +77,11 @@
 
 ## Codex実行リマインド
 
+- [2026-12-07-weekly-codex-reminder.md](outputs/reminders/2026-12-07-weekly-codex-reminder.md)
 - [2026-12-07-daily-codex-reminder.md](outputs/reminders/2026-12-07-daily-codex-reminder.md)
 - [2026-12-06-draft-codex-reminder.md](outputs/reminders/2026-12-06-draft-codex-reminder.md)
 - [2026-12-06-daily-codex-reminder.md](outputs/reminders/2026-12-06-daily-codex-reminder.md)
 - [2026-12-05-draft-codex-reminder.md](outputs/reminders/2026-12-05-draft-codex-reminder.md)
-- [2026-12-05-daily-codex-reminder.md](outputs/reminders/2026-12-05-daily-codex-reminder.md)
 
 
 ## 公開済み記事
